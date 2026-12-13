@@ -1,0 +1,151 @@
+{
+  "episode_id": "min-due-card-trap-50k-hi",
+  "format": "short",
+  "series": "fee_traps",
+  "language": "hi",
+  "target_duration_sec": 45,
+  "metadata": {
+    "title_variants": [
+      "₹50,000 के Credit Card Bill पर ₹91,021 सिर्फ ब्याज?!",
+      "Credit Card Minimum Due का सबसे बड़ा जाल!",
+      "5% Minimum Due भरने की असली कीमत: ₹1,41,021"
+    ],
+    "description": "₹50,000 के Credit Card बिल पर हर महीने सिर्फ 5% Minimum Due भरने और 3.5% मासिक ब्याज लगने का पूरा गणित।",
+    "tags": [
+      "credit card trap",
+      "minimum amount due",
+      "credit card hindi",
+      "personal finance india",
+      "debt trap"
+    ],
+    "pinned_comment": "उदाहरण गणना: ₹50,000 बैलेंस, 3.5% मासिक ब्याज (42% सालाना), हर महीने बकाया का 5% भुगतान (न्यूनतम ₹500), बिना किसी नए खर्च के।"
+  },
+  "assumptions": [
+    "उदाहरण: ₹50,000 का शुरुआती क्रेडिट कार्ड बिल जिस पर कोई नया खर्च नहीं जोड़ा गया।",
+    "हर महीने बकाया राशि पर 3.5% ब्याज जुड़ने के बाद 5% Minimum Due (कम से कम ₹500) का भुगतान माना गया है।"
+  ],
+  "verified_facts": [
+    { "fact_id": "F01", "label": "Card bill balance", "formatted_value": "₹50,000", "source_id": "S01" },
+    { "fact_id": "F02", "label": "Minimum due percent", "formatted_value": "5%", "source_id": "S01" },
+    { "fact_id": "F03", "label": "First minimum payment", "formatted_value": "₹2,500", "source_id": "S01" },
+    { "fact_id": "F04", "label": "Monthly interest rate", "formatted_value": "3.5%", "source_id": "S01" },
+    { "fact_id": "F05", "label": "Annualized interest rate", "formatted_value": "42%", "source_id": "S01" },
+    { "fact_id": "F06", "label": "Payoff time in months", "formatted_value": "131 months", "source_id": "S01" },
+    { "fact_id": "F07", "label": "Minimum payment floor", "formatted_value": "₹500", "source_id": "S01" },
+    { "fact_id": "F08", "label": "Total amount paid", "formatted_value": "₹1,41,021", "source_id": "S01" },
+    { "fact_id": "F09", "label": "Extra interest paid", "formatted_value": "₹91,021", "source_id": "S01" }
+  ],
+  "scenes": [
+    {
+      "scene_index": 0,
+      "role": "hook",
+      "start_sec": 0,
+      "duration_sec": 8,
+      "narration": "₹50,000 का क्रेडिट कार्ड बिल... और सिर्फ Minimum Due भरने की गलती पर ₹91,021 एक्स्ट्रा ब्याज!",
+      "on_screen_headline": "₹91,021 सिर्फ ब्याज?!",
+      "fact_refs": ["F01", "F09"],
+      "visual": {
+        "component": "big_stat",
+        "data": {
+          "theme": "danger",
+          "badge": "CREDIT CARD MINIMUM DUE TRAP",
+          "value": 91021,
+          "subtitle": "₹50,000 के बिल पर एक्स्ट्रा ब्याज का झटका"
+        }
+      }
+    },
+    {
+      "scene_index": 1,
+      "role": "context",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "narration": "सोचो ₹50,000 का बिल आया और आपने सोचा — अभी बस 5% Minimum Due देकर Late Fee बचा लेता हूँ।",
+      "on_screen_headline": "5% Minimum Due का भ्रम",
+      "fact_refs": ["F01", "F02", "F04", "F05"],
+      "visual": {
+        "component": "callout_card",
+        "data": {
+          "rows": [
+            { "label": "कार्ड का बिल", "value": "₹50,000" },
+            { "label": "Minimum Due", "value": "सिर्फ 5%" },
+            { "label": "असली ब्याज", "value": "3.5%/माह (42%/साल)" }
+          ]
+        }
+      }
+    },
+    {
+      "scene_index": 2,
+      "role": "math_step",
+      "start_sec": 18,
+      "duration_sec": 10,
+      "narration": "लेकिन बाकी बचे पैसे पर हर महीने 3.5% यानी सालाना 42% ब्याज जुड़ता रहता है, और कुल पेमेंट ₹1,41,021 पहुंच जाती है।",
+      "on_screen_headline": "42% ब्याज → ₹1,41,021",
+      "fact_refs": ["F04", "F05", "F08"],
+      "visual": {
+        "component": "line_growth",
+        "data": {
+          "theme": "danger",
+          "header": "CUMULATIVE PAYMENT · 131 महीने का जाल",
+          "startLabel": "Month 1",
+          "target": 141021,
+          "rate": 1.08
+        }
+      }
+    },
+    {
+      "scene_index": 3,
+      "role": "comparison",
+      "start_sec": 28,
+      "duration_sec": 10,
+      "narration": "बिना एक रुपया नया खर्च किए, ₹50,000 के बिल के बदले आपकी जेब से ₹1,41,021 निकल जाते हैं — करीब ग्यारह साल में!",
+      "on_screen_headline": "₹50,000 vs ₹1,41,021",
+      "fact_refs": ["F01", "F06", "F08", "F09"],
+      "visual": {
+        "component": "bar_compare",
+        "data": {
+          "theme": "danger",
+          "header": "असली बिल बनाम कुल चुकाई रकम",
+          "leftLabel": "असली बिल",
+          "leftValue": 50000,
+          "leftShort": "₹50,000",
+          "rightLabel": "कुल पेमेंट",
+          "rightValue": 141021,
+          "rightShort": "₹1.41L",
+          "gapBadge": "+₹91,021 INTEREST"
+        }
+      }
+    },
+    {
+      "scene_index": 4,
+      "role": "takeaway",
+      "start_sec": 38,
+      "duration_sec": 10,
+      "narration": "याद रखो — Minimum Due सिर्फ बैंक को अमीर बनाता है। क्रेडिट कार्ड इस्तेमाल करो तो हर महीने Total Due ही भरो!",
+      "on_screen_headline": "हमेशा Total Due ही भरें",
+      "fact_refs": ["F09"],
+      "visual": {
+        "component": "fee_drain",
+        "data": {
+          "theme": "danger",
+          "header": "GOLDEN CREDIT CARD RULE",
+          "pill": "- ₹91,021 बचाएं",
+          "body": "Minimum Due सिर्फ Late Fee रोकता है, 42% ब्याज नहीं।\nहर महीने 100% Total Amount Due ही भरें!"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Illustrative revolving credit card amortization model (3.5%/mo, 5% min due, ₹500 floor)",
+      "publisher": "Channel Math Model",
+      "as_of_date": "2026-12-13",
+      "url": "https://www.rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=3580"
+    }
+  ],
+  "compliance": {
+    "educational_disclaimer": "केवल शैक्षिक उदाहरण के लिए, यह व्यक्तिगत वित्तीय सलाह नहीं है। कार्ड शर्तें बैंक के अनुसार बदल सकती हैं।",
+    "contains_realistic_synthetic_media": false,
+    "no_guaranteed_return_claims": true
+  }
+}

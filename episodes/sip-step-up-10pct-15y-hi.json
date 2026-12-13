@@ -1,0 +1,146 @@
+{
+  "episode_id": "sip-step-up-10pct-15y-hi",
+  "format": "short",
+  "series": "monthly_math",
+  "language": "hi",
+  "target_duration_sec": 45,
+  "metadata": {
+    "title_variants": [
+      "10% Step-Up SIP से 15 साल में ₹36.38 लाख Extra!",
+      "Normal SIP vs 10% Step-Up SIP on ₹10,000/Month",
+      "Salary बढ़े तो SIP क्यों बढ़ाएं? ₹86.83 लाख का गणित"
+    ],
+    "description": "₹10,000 महीने की Normal SIP बनाम हर साल 10% Step-Up SIP का 15 साल का आसान गणित (12% सालाना रिटर्न मानकर)।",
+    "tags": [
+      "step up sip",
+      "sip hindi",
+      "mutual funds hindi",
+      "personal finance india",
+      "compounding"
+    ],
+    "pinned_comment": "उदाहरण गणना: ₹10,000/माह SIP, 15 साल, 12.0% सालाना रिटर्न (टैक्स और फीस से पहले)।"
+  },
+  "assumptions": [
+    "उदाहरण: ₹10,000 प्रति माह की SIP, 15 साल तक 12.0% सालाना रिटर्न (मासिक कंपाउंडिंग) पर।",
+    "Step-Up SIP में हर साल मासिक निवेश 10% बढ़ाया गया है।"
+  ],
+  "verified_facts": [
+    { "fact_id": "F01", "label": "Starting monthly SIP", "formatted_value": "₹10,000", "source_id": "S01" },
+    { "fact_id": "F02", "label": "Time horizon", "formatted_value": "15 years", "source_id": "S01" },
+    { "fact_id": "F03", "label": "Annual return", "formatted_value": "12.0%", "source_id": "S01" },
+    { "fact_id": "F04", "label": "Annual step-up", "formatted_value": "10%", "source_id": "S01" },
+    { "fact_id": "F05", "label": "Normal SIP invested", "formatted_value": "₹18,00,000", "source_id": "S01" },
+    { "fact_id": "F06", "label": "Normal SIP corpus", "formatted_value": "₹50,45,760", "source_id": "S01" },
+    { "fact_id": "F07", "label": "Step-up SIP invested", "formatted_value": "₹38,12,698", "source_id": "S01" },
+    { "fact_id": "F08", "label": "Step-up SIP corpus", "formatted_value": "₹86,83,849", "source_id": "S01" },
+    { "fact_id": "F09", "label": "Extra wealth created", "formatted_value": "₹36,38,089", "source_id": "S01" }
+  ],
+  "scenes": [
+    {
+      "scene_index": 0,
+      "role": "hook",
+      "start_sec": 0,
+      "duration_sec": 8,
+      "narration": "सोचो... अगर आप हर साल अपनी SIP सिर्फ 10% बढ़ाओ, तो 15 साल में सीधे ₹36,38,089 एक्स्ट्रा बन सकते हैं!",
+      "on_screen_headline": "+₹36,38,089 Extra Wealth",
+      "fact_refs": ["F02", "F04", "F09"],
+      "visual": {
+        "component": "big_stat",
+        "data": {
+          "badge": "10% ANNUAL STEP-UP POWER",
+          "value": 3638089,
+          "subtitle": "Normal SIP vs 10% Step-Up SIP · 15 साल"
+        }
+      }
+    },
+    {
+      "scene_index": 1,
+      "role": "context",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "narration": "सिंपल हिसाब लगाते हैं — मान लो आप ₹10,000 महीने की नॉर्मल SIP 15 साल तक 12.0% रिटर्न पर चलाते हो।",
+      "on_screen_headline": "Normal SIP: ₹10,000/माह",
+      "fact_refs": ["F01", "F02", "F03"],
+      "visual": {
+        "component": "callout_card",
+        "data": {
+          "rows": [
+            { "label": "शुरुआती SIP", "value": "₹10,000 / माह" },
+            { "label": "समय अवधि", "value": "15 साल" },
+            { "label": "अनुमानित रिटर्न", "value": "12.0% सालाना" }
+          ]
+        }
+      }
+    },
+    {
+      "scene_index": 2,
+      "role": "math_step",
+      "start_sec": 18,
+      "duration_sec": 10,
+      "narration": "नॉर्मल SIP में आपकी जेब से जाते हैं ₹18,00,000... और आपका फंड बनता है ₹50,45,760।",
+      "on_screen_headline": "Normal SIP: ₹50,45,760",
+      "fact_refs": ["F05", "F06"],
+      "visual": {
+        "component": "line_growth",
+        "data": {
+          "header": "NORMAL SIP · ₹10,000/माह (12% रिटर्न)",
+          "target": 5045760,
+          "rate": 1.12
+        }
+      }
+    },
+    {
+      "scene_index": 3,
+      "role": "comparison",
+      "start_sec": 28,
+      "duration_sec": 10,
+      "narration": "लेकिन जैसे-जैसे सैलरी बढ़े, बस 10% Step-Up कर दो — तो ₹38,12,698 के निवेश पर सीधा ₹86,83,849 का फंड तैयार!",
+      "on_screen_headline": "Step-Up SIP: ₹86,83,849",
+      "fact_refs": ["F04", "F07", "F08"],
+      "visual": {
+        "component": "bar_compare",
+        "data": {
+          "header": "15 साल में कुल फंड की तुलना",
+          "leftLabel": "Normal SIP",
+          "leftValue": 5045760,
+          "leftShort": "₹50.45L",
+          "rightLabel": "10% Step-Up",
+          "rightValue": 8683849,
+          "rightShort": "₹86.83L",
+          "gapBadge": "+₹36.38L EXTRA"
+        }
+      }
+    },
+    {
+      "scene_index": 4,
+      "role": "takeaway",
+      "start_sec": 38,
+      "duration_sec": 10,
+      "narration": "तो अगली बार सैलरी बढ़े, लाइफस्टाइल नहीं — पहले अपनी SIP 10% बढ़ाओ। कंपाउंडिंग का असली जादू यहीं है!",
+      "on_screen_headline": "Salary बढ़े → SIP 10% बढ़ाएं",
+      "fact_refs": ["F04", "F09"],
+      "visual": {
+        "component": "fee_drain",
+        "data": {
+          "header": "STEP-UP SIP FORMULA",
+          "pill": "+ ₹36,38,089",
+          "body": "सैलरी बढ़े तो खर्च नहीं, SIP 10% बढ़ाएं।\n15 साल में फर्क ₹36.38 लाख का!"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Illustrative monthly compounding calculation",
+      "publisher": "Channel Math Model",
+      "as_of_date": "2026-12-13",
+      "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator"
+    }
+  ],
+  "compliance": {
+    "educational_disclaimer": "केवल शैक्षिक उदाहरण के लिए, यह व्यक्तिगत निवेश या टैक्स सलाह नहीं है।",
+    "contains_realistic_synthetic_media": false,
+    "no_guaranteed_return_claims": true
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "episode_id": "fee-drag-1pct-15y-hi",
+    "topic_key": "mutual_fund_expense_ratio_1pct_fee_drag",
+    "topic_summary": "How a 1% mutual fund expense ratio gap (0.2% Direct vs 1.2% Regular) quietly costs ₹4.47 lakh on a ₹10,000/month SIP over 15 years",
+    "inspired_by_warikoo_title": "Direct vs Regular Mutual Funds - 1% Commission Trap",
+    "episode_path": "episodes/fee-drag-1pct-15y-hi.json",
+    "video_path": "out/fee-drag-1pct-15y-hi.mp4",
+    "youtube_url": "https://youtube.com/shorts/w39ToD9gxOs",
+    "created_at": "2026-12-13T16:20:40Z"
+  },
+  {
+    "episode_id": "sip-step-up-10pct-15y-hi",
+    "topic_key": "step_up_sip_10pct_annual_increase",
+    "topic_summary": "Normal flat ₹10,000/month SIP vs 10% annual Step-Up SIP over 15 years creating ₹36.38 lakh extra wealth",
+    "inspired_by_warikoo_title": "Step-Up SIP Magic: Increase SIP With Your Salary Hike",
+    "episode_path": "episodes/sip-step-up-10pct-15y-hi.json",
+    "video_path": "out/sip-step-up-10pct-15y-hi.mp4",
+    "youtube_url": "https://youtube.com/shorts/l5PBBa9bFGk",
+    "created_at": "2026-12-13T16:31:20Z"
+  },
+  {
+    "episode_id": "min-due-card-trap-50k-hi",
+    "topic_key": "credit_card_5pct_minimum_due_debt_trap",
+    "topic_summary": "Credit card 5% Minimum Amount Due trap on a ₹50,000 bill at 3.5%/month (42%/year) adding ₹91,021 extra interest over 131 months",
+    "inspired_by_warikoo_title": "Credit Card Minimum Due Trap - Never Pay Only 5%",
+    "episode_path": "episodes/min-due-card-trap-50k-hi.json",
+    "video_path": "out/min-due-card-trap-50k-hi.mp4",
+    "youtube_url": "https://youtube.com/shorts/WJjPq6gzpbE",
+    "created_at": "2026-12-13T16:58:12Z"
+  },
+  {
+    "episode_id": "car-buying-20-4-10-rule-hi",
+    "topic_key": "car_affordability_20_4_10_rule",
+    "topic_summary": "Applying the 20/4/10 rule to show why a ₹15 Lakh car is a financial trap for someone earning ₹1 Lakh per month.",
+    "inspired_by_warikoo_title": "EV Ki Battery RENT Par Ya Kharidkar? Asli Cost Ka Maths!",
+    "episode_path": "episodes/car-buying-20-4-10-rule-hi.json",
+    "video_path": "out/car-buying-20-4-10-rule-hi.mp4",
+    "youtube_url": "https://youtube.com/shorts/rRtsfbmPsEM",
+    "created_at": "2026-12-13T17:07:39.158Z"
+  },
+  {
+    "episode_id": "salary-budget-50-30-20-hi",
+    "topic_key": "budgeting_50_30_20_rule_wealth_impact",
+    "topic_summary": "How following the 50/30/20 rule on a ₹50,000 salary vs spending just 10% more on 'wants' creates a wealth gap of ₹49.4 lakh over 20 years.",
+    "inspired_by_warikoo_title": "₹2 LAKH Mahine Mein Kaisi Life Aur Kitni Bachat?",
+    "episode_path": "episodes/salary-budget-50-30-20-hi.json",
+    "video_path": "out/salary-budget-50-30-20-hi.mp4",
+    "youtube_url": "https://youtube.com/shorts/hTzIUtPf2P0",
+    "created_at": "2026-12-13T17:13:41.333Z"
+  }
+]

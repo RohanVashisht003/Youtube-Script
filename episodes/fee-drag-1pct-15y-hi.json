@@ -1,0 +1,175 @@
+{
+  "episode_id": "fee-drag-1pct-15y-hi",
+  "format": "short",
+  "series": "fee_traps",
+  "language": "hi",
+  "target_duration_sec": 45,
+  "metadata": {
+    "title_variants": [
+      "1% Expense Ratio से 15 साल में ₹4.47 लाख का नुकसान!",
+      "0.2% vs 1.2% Mutual Fund Fee on ₹10,000/Month SIP",
+      "Mutual Fund की 1% Fee चुपचाप कितना काटती है?"
+    ],
+    "description": "₹10,000 महीने की SIP पर 15 साल में 0.2% बनाम 1.2% सालाना Expense Ratio का आसान गणित।",
+    "tags": [
+      "mutual funds hindi",
+      "expense ratio",
+      "SIP math",
+      "investing hindi",
+      "personal finance india"
+    ],
+    "pinned_comment": "उदाहरण गणना: 12.0% सालाना ग्रॉस रिटर्न (फीस और टैक्स से पहले) मानकर।"
+  },
+  "assumptions": [
+    "उदाहरण: ₹10,000 प्रति माह की SIP, 15 साल तक मासिक कंपाउंडिंग के साथ।",
+    "12.0% सालाना ग्रॉस रिटर्न (Expense Ratio, टैक्स और Exit Load से पहले) माना गया है।"
+  ],
+  "verified_facts": [
+    {
+      "fact_id": "F01",
+      "label": "Monthly contribution",
+      "formatted_value": "₹10,000",
+      "source_id": "S01"
+    },
+    {
+      "fact_id": "F02",
+      "label": "Time horizon",
+      "formatted_value": "15 years",
+      "source_id": "S01"
+    },
+    {
+      "fact_id": "F03",
+      "label": "Total invested",
+      "formatted_value": "₹18,00,000",
+      "source_id": "S01"
+    },
+    {
+      "fact_id": "F04",
+      "label": "Low expense ratio",
+      "formatted_value": "0.2%",
+      "source_id": "S01"
+    },
+    {
+      "fact_id": "F05",
+      "label": "Higher expense ratio",
+      "formatted_value": "1.2%",
+      "source_id": "S01"
+    },
+    {
+      "fact_id": "F06",
+      "label": "Net annual return (low fee)",
+      "formatted_value": "11.8%",
+      "source_id": "S01"
+    },
+    {
+      "fact_id": "F07",
+      "label": "Net annual return (higher fee)",
+      "formatted_value": "10.8%",
+      "source_id": "S01"
+    },
+    {
+      "fact_id": "F08",
+      "label": "Illustrative value (low fee)",
+      "formatted_value": "₹49,50,217",
+      "source_id": "S01"
+    },
+    {
+      "fact_id": "F09",
+      "label": "Illustrative value (higher fee)",
+      "formatted_value": "₹45,03,061",
+      "source_id": "S01"
+    },
+    {
+      "fact_id": "F10",
+      "label": "Difference lost to fee gap",
+      "formatted_value": "₹4,47,156",
+      "source_id": "S01"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_index": 0,
+      "role": "hook",
+      "start_sec": 0,
+      "duration_sec": 8,
+      "narration": "सिर्फ 0.2% और 1.2% फीस का फर्क आपके ₹4,47,156 चुपचाप कम कर देता है।",
+      "on_screen_headline": "₹4,47,156 का Fee Gap",
+      "fact_refs": ["F04", "F05", "F10"],
+      "visual": {
+        "component": "big_stat",
+        "highlight_series": "fee_gap",
+        "data_points": []
+      }
+    },
+    {
+      "scene_index": 1,
+      "role": "context",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "narration": "मान लीजिए आप हर महीने ₹10,000 की SIP 15 साल तक करते हैं, यानी कुल ₹18,00,000 निवेश।",
+      "on_screen_headline": "₹10,000/माह · 15 साल",
+      "fact_refs": ["F01", "F02", "F03"],
+      "visual": {
+        "component": "callout_card",
+        "highlight_series": "invested",
+        "data_points": []
+      }
+    },
+    {
+      "scene_index": 2,
+      "role": "math_step",
+      "start_sec": 18,
+      "duration_sec": 10,
+      "narration": "0.2% फीस के बाद 11.8% नेट रिटर्न पर आपका फंड ₹49,50,217 तक पहुंचता है।",
+      "on_screen_headline": "कम फीस: ₹49,50,217",
+      "fact_refs": ["F04", "F06", "F08"],
+      "visual": {
+        "component": "line_growth",
+        "highlight_series": "low_fee",
+        "data_points": []
+      }
+    },
+    {
+      "scene_index": 3,
+      "role": "comparison",
+      "start_sec": 28,
+      "duration_sec": 10,
+      "narration": "लेकिन 1.2% फीस पर 10.8% नेट रिटर्न से वही पैसा सिर्फ ₹45,03,061 बनता है।",
+      "on_screen_headline": "ज्यादा फीस: ₹45,03,061",
+      "fact_refs": ["F05", "F07", "F09"],
+      "visual": {
+        "component": "bar_compare",
+        "highlight_series": "high_fee",
+        "data_points": []
+      }
+    },
+    {
+      "scene_index": 4,
+      "role": "takeaway",
+      "start_sec": 38,
+      "duration_sec": 10,
+      "narration": "निवेश से पहले Expense Ratio ज़रूर चेक करें, वरना कंपाउंडिंग में छोटी फीस बड़ा नुकसान बन जाती है।",
+      "on_screen_headline": "पहले Expense Ratio चेक करें",
+      "fact_refs": ["F10"],
+      "visual": {
+        "component": "fee_drain",
+        "highlight_series": "fee_gap",
+        "data_points": []
+      }
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Illustrative monthly compounding calculation (calc.mjs)",
+      "publisher": "Channel Math Model",
+      "as_of_date": "2026-12-13",
+      "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator"
+    }
+  ],
+  "compliance": {
+    "educational_disclaimer": "केवल शैक्षिक उदाहरण के लिए, यह व्यक्तिगत निवेश या टैक्स सलाह नहीं है।",
+    "contains_realistic_synthetic_media": false,
+    "no_guaranteed_return_claims": true
+  }
+}

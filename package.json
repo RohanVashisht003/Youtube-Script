@@ -1,0 +1,21 @@
+{
+  "name": "finance-shorts-pipeline",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "daily-batch": "node daily-batch.mjs",
+    "next-short": "node next-warikoo-short.mjs",
+    "render": "node render-short.mjs",
+    "upload": "node upload-short.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "ajv": "^8.20.0",
+    "googleapis": "^191.0.0"
+  }
+}

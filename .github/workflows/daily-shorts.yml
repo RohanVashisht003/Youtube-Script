@@ -1,0 +1,76 @@
+name: Daily 8AM Finance Shorts (5 Videos)
+
+on:
+  schedule:
+    # 02:30 UTC = 08:00 AM IST every day
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+    inputs:
+      count:
+        description: "Number of fresh Shorts to generate & upload"
+        required: false
+        default: "5"
+      mode:
+        description: "Publishing mode (scheduled = 8:30 AM..8:30 PM IST slots)"
+        required: false
+        default: "scheduled"
+        type: choice
+        options:
+          - scheduled
+          - public
+          - private
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-shorts-pipeline
+  cancel-in-progress: false
+
+jobs:
+  generate-and-upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Ensure FFmpeg is available
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update && sudo apt-get install -y ffmpeg
+          fi
+          ffmpeg -version | head -n 1
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate, render, and upload daily Shorts batch
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_CLIENT_SECRET_JSON: ${{ secrets.YOUTUBE_CLIENT_SECRET_JSON }}
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          SHORTS_COUNT: ${{ inputs.count || '5' }}
+          PUBLISH_MODE: ${{ inputs.mode || 'scheduled' }}
+        run: node daily-batch.mjs
+
+      - name: Persist updated published-history.json and episodes to repo
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add published-history.json episodes/
+          if git diff --cached --quiet; then
+            echo "No new episodes to commit."
+          else
+            git commit -m "chore: record daily shorts history [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi

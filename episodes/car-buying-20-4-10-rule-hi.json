@@ -1,0 +1,224 @@
+{
+  "episode_id": "car-buying-20-4-10-rule-hi",
+  "format": "short",
+  "series": "comparison",
+  "language": "hi",
+  "target_duration_sec": 45,
+  "metadata": {
+    "title_variants": [
+      "₹1 Lakh Salary? Don't buy a ₹15 Lakh Car! 🚫",
+      "The 20/4/10 Rule: Car Buying Trap Exposed 📉",
+      "Why your dream car is making you poor! 🚗💨"
+    ],
+    "description": "अगर आपकी Salary ₹1,00,000 है, तो ₹15,00,000 की कार आपके लिए एक Financial Trap हो सकती है। 20/4/10 Rule से समझिए असली गणित।",
+    "tags": [
+      "personal finance india",
+      "car loan tips",
+      "warikoo style",
+      "hindi shorts",
+      "money management"
+    ],
+    "pinned_comment": "याद रखिए: आपकी EMI आपकी Monthly Salary के 10% से ज्यादा नहीं होनी चाहिए। सुरक्षित खेलें!"
+  },
+  "assumptions": [
+    "₹1,00,000 प्रति माह की इन-हैंड सैलरी और ₹15 लाख की कार की ऑन-रोड कीमत मानी गई है।",
+    "कार लोन की ब्याज दर 9.5% सालाना और 4 साल की समय सीमा मानी गई है।"
+  ],
+  "verified_facts": [
+    {
+      "fact_id": "F01",
+      "label": "Monthly In-hand Salary",
+      "formatted_value": "₹1,00,000",
+      "source_id": "S01"
+    },
+    {
+      "fact_id": "F02",
+      "label": "Dream Car Price",
+      "formatted_value": "₹15,00,000",
+      "source_id": "S01"
+    },
+    {
+      "fact_id": "F03",
+      "label": "Recommended Down Payment (20%)",
+      "formatted_value": "₹3,00,000",
+      "source_id": "S01"
+    },
+    {
+      "fact_id": "F04",
+      "label": "Loan Amount",
+      "formatted_value": "₹12,00,000",
+      "source_id": "S01"
+    },
+    {
+      "fact_id": "F05",
+      "label": "Loan Tenure",
+      "formatted_value": "4 years",
+      "source_id": "S01"
+    },
+    {
+      "fact_id": "F06",
+      "label": "Interest Rate",
+      "formatted_value": "9.5%",
+      "source_id": "S01"
+    },
+    {
+      "fact_id": "F07",
+      "label": "Actual Monthly EMI",
+      "formatted_value": "₹30,148",
+      "source_id": "S01"
+    },
+    {
+      "fact_id": "F08",
+      "label": "Max Recommended EMI (10% of Income)",
+      "formatted_value": "₹10,000",
+      "source_id": "S01"
+    },
+    {
+      "fact_id": "F09",
+      "label": "Monthly Budget Deficit",
+      "formatted_value": "₹20,148",
+      "source_id": "S01"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_index": 0,
+      "role": "hook",
+      "start_sec": 0,
+      "duration_sec": 8,
+      "narration": "₹1,00,000 की Salary में ₹15,00,000 की गाड़ी? सुनने में बहुत अच्छा लगता है, पर ये एक खतरनाक Financial Trap है। चलिए Car Buying Rule से सच जानते हैं।",
+      "on_screen_headline": "₹15,00,000 CAR IS A TRAP!",
+      "fact_refs": [
+        "F01",
+        "F02"
+      ],
+      "visual": {
+        "component": "big_stat",
+        "data": {
+          "theme": "danger",
+          "badge": "FINANCIAL WARNING",
+          "value": 1500000,
+          "subtitle": "Car Price vs Salary Trap"
+        }
+      }
+    },
+    {
+      "scene_index": 1,
+      "role": "context",
+      "start_sec": 8,
+      "duration_sec": 10,
+      "narration": "मान लो आप ₹15,00,000 की कार देख रहे हो। Rule के हिसाब से ₹3,00,000 Down Payment तो देनी ही होगी। पर असली Financial Trap तो EMI में छुपा है।",
+      "on_screen_headline": "THE ₹3,00,000 DOWN PAYMENT",
+      "fact_refs": [
+        "F02",
+        "F03"
+      ],
+      "visual": {
+        "component": "callout_card",
+        "data": {
+          "rows": [
+            {
+              "label": "Car Price",
+              "value": "₹15,00,000"
+            },
+            {
+              "label": "Down Payment",
+              "value": "₹3,00,000"
+            },
+            {
+              "label": "Salary",
+              "value": "₹1,00,000"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene_index": 2,
+      "role": "math_step",
+      "start_sec": 18,
+      "duration_sec": 10,
+      "narration": "बचा हुआ ₹12,00,000 का Loan अगर आप 4 years के लिए 9.5% Interest पर लेते हो, तो EMI बनती है ₹30,148. ये आपकी जेब पर बहुत भारी पड़ेगा।",
+      "on_screen_headline": "LOAN & INTEREST DRAIN",
+      "fact_refs": [
+        "F04",
+        "F05",
+        "F06",
+        "F07"
+      ],
+      "visual": {
+        "component": "line_growth",
+        "data": {
+          "theme": "danger",
+          "header": "LOAN BURDEN OVER 4 YEARS",
+          "startLabel": "Loan Start",
+          "target": 1200000,
+          "rate": 1.095
+        }
+      }
+    },
+    {
+      "scene_index": 3,
+      "role": "comparison",
+      "start_sec": 28,
+      "duration_sec": 10,
+      "narration": "आपकी Salary ₹1,00,000 है, तो EMI ₹10,000 से ज्यादा नहीं होनी चाहिए। पर यहाँ आप ₹30,148 दे रहे हो। ये ₹20,148 का सीधा हर महीने का नुकसान है!",
+      "on_screen_headline": "EMI VS SALARY LIMIT",
+      "fact_refs": [
+        "F01",
+        "F08",
+        "F07",
+        "F09"
+      ],
+      "visual": {
+        "component": "bar_compare",
+        "data": {
+          "theme": "danger",
+          "header": "Monthly Budget Gap",
+          "leftLabel": "Safe EMI",
+          "leftValue": 10000,
+          "leftShort": "₹10K",
+          "rightLabel": "Actual EMI",
+          "rightValue": 30148,
+          "rightShort": "₹30.1K",
+          "gapBadge": "+₹20,148 EXTRA"
+        }
+      }
+    },
+    {
+      "scene_index": 4,
+      "role": "takeaway",
+      "start_sec": 38,
+      "duration_sec": 10,
+      "narration": "ये एक्स्ट्रा ₹20,148 आपकी Wealth और Future SIP को खत्म कर देगा। 4 years तक ये बोझ मत उठाओ। दिखावे के लिए अपनी Financial Freedom मत बेचो।",
+      "on_screen_headline": "FOLLOW THE CAR BUYING RULE",
+      "fact_refs": [
+        "F05",
+        "F09"
+      ],
+      "visual": {
+        "component": "fee_drain",
+        "data": {
+          "theme": "danger",
+          "header": "STOP THE MONEY LEAK",
+          "pill": "₹20,148 MONTHLY LOSS",
+          "body": "Don't let a car kill your SIP \n Invest for your future instead"
+        }
+      }
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S01",
+      "title": "Illustrative financial calculation model",
+      "publisher": "Channel Math Model",
+      "as_of_date": "2026-12-13",
+      "url": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator"
+    }
+  ],
+  "compliance": {
+    "educational_disclaimer": "केवल शैक्षिक उदाहरण के लिए, यह व्यक्तिगत निवेश या टैक्स सलाह नहीं है।",
+    "contains_realistic_synthetic_media": false,
+    "no_guaranteed_return_claims": true
+  }
+}

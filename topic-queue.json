@@ -1,0 +1,86 @@
+[
+  {
+    "episode_id": "fee-drag-1pct-15y",
+    "format": "short",
+    "series": "fee_traps",
+    "source_type": "evergreen_math",
+    "priority": 1,
+    "status": "queued",
+    "params": {
+      "monthly_amount": 10000,
+      "years": 15,
+      "gross_annual_rate": 0.12,
+      "low_fee": 0.002,
+      "high_fee": 0.012
+    }
+  },
+  {
+    "episode_id": "sip-step-up-10pct-15y",
+    "format": "short",
+    "series": "monthly_math",
+    "source_type": "evergreen_math",
+    "priority": 2,
+    "status": "queued",
+    "params": {
+      "monthly_amount": 10000,
+      "years": 15,
+      "annual_rate": 0.12,
+      "annual_step_up": 0.10
+    }
+  },
+  {
+    "episode_id": "inflation-erosion-6pct-20y",
+    "format": "short",
+    "series": "policy_explainer",
+    "source_type": "evergreen_math",
+    "priority": 3,
+    "status": "queued",
+    "params": {
+      "principal": 1000000,
+      "years": 20,
+      "nominal_rate": 0.07,
+      "inflation_rate": 0.06
+    }
+  },
+  {
+    "episode_id": "prepay-loan-vs-invest-10y",
+    "format": "short",
+    "series": "comparison",
+    "source_type": "evergreen_math",
+    "priority": 4,
+    "status": "queued",
+    "params": {
+      "monthly_surplus": 10000,
+      "years": 10,
+      "loan_rate": 0.085,
+      "invest_rate": 0.11
+    }
+  },
+  {
+    "episode_id": "min-due-card-trap-50k",
+    "format": "short",
+    "series": "fee_traps",
+    "source_type": "evergreen_math",
+    "priority": 5,
+    "status": "queued",
+    "params": {
+      "balance": 50000,
+      "monthly_rate": 0.035,
+      "min_due_pct": 0.05
+    }
+  },
+  {
+    "episode_id": "start-5y-later-sip-20y",
+    "format": "short",
+    "series": "monthly_math",
+    "source_type": "evergreen_math",
+    "priority": 6,
+    "status": "queued",
+    "params": {
+      "monthly_amount": 10000,
+      "early_years": 20,
+      "late_years": 15,
+      "annual_rate": 0.12
+    }
+  }
+]
